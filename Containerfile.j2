@@ -24,9 +24,22 @@ RUN TREK_TAG=$(fetch -qo - "${UPSTREAM_URL}" | jq -r .tag_name) && \
     printf '%s' "${TREK_TAG#v}" > /build/VERSION && \
     echo 'allow-scripts=better-sqlite3' >> /build/.npmrc
 
-# TREK 5 server tsc needs more than the default ~2 GB heap (upstream sets 4096 too).
+# TREK 5.3+ compiles server/src with @swc/core (no FreeBSD native binding),
+# calling transformFileSync with swcrc: false. Swap in @swc/wasm of the same version.
 RUN cd /build && \
     NODE_ENV=development npm ci && \
+    SWC_VERSION="$(node -p "require('/build/node_modules/@swc/core/package.json').version")" && \
+    npm install --no-save --no-audit --no-fund --prefix /tmp/swcwasm "@swc/wasm@${SWC_VERSION}" && \
+    rm -rf /build/node_modules/@swc/wasm && \
+    mv /tmp/swcwasm/node_modules/@swc/wasm /build/node_modules/@swc/wasm && \
+    rm -rf /tmp/swcwasm && \
+    printf '%s\n' \
+        'const fs = require("fs");' \
+        'const wasm = require("@swc/wasm");' \
+        'exports.transformSync = (code, opts = {}) => wasm.transformSync(code, opts);' \
+        'exports.transformFileSync = (filename, opts = {}) =>' \
+        '  wasm.transformSync(fs.readFileSync(filename, "utf8"), { ...opts, filename });' \
+        > /build/node_modules/@swc/core/index.js && \
     npm run build --workspace=shared && \
     NODE_OPTIONS=--max-old-space-size=4096 npm run build --workspace=server && \
     cd client && \
