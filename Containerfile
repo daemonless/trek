@@ -4,7 +4,7 @@
 # Source: Containerfile.j2
 # --------------------------------------------------------------------------
 
-ARG BASE_VERSION=15.1
+ARG BASE_VERSION=15
 
 # ---------------------------------------------------------------------------
 # Stage 1: build the React client and resolve server production deps
