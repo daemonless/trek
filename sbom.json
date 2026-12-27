@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-25T10:33:26Z",
+  "generated": "2026-12-27T14:39:33Z",
   "image": "trek",
   "tags": {
     "latest": {
-      "app_version": "5.3.0",
+      "app_version": "5.3.1",
       "arch": "amd64",
-      "generated": "2026-12-25T10:31:38Z",
+      "generated": "2026-12-27T14:37:55Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -14,238 +14,231 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-audit-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-blocklist",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-bzip2-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-certctl",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-clibs",
-            "version": "15.1p4"
-          },
-          {
-            "licenses": [
-              "CDDL-1.0"
-            ],
-            "name": "FreeBSD-ctf-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD-3-Clause"
             ],
             "name": "FreeBSD-dhclient",
-            "version": "15.1p4"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-fetch",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1p8"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libarchive",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libbsdstat",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libcasper",
-            "version": "15.1p4"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libexecinfo",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libldns",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libmagic",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libucl",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-locales",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-mtree",
-            "version": "15.1p2"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-ncurses-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl-lib",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pam-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pkg-bootstrap",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-rc",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-resolvconf",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p8"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-tcpd",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-ufs-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p8"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-xz-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "CDDL-1.0"
             ],
             "name": "FreeBSD-zfs-lib",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "Zlib"
             ],
             "name": "FreeBSD-zlib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "PD"
             ],
             "name": "FreeBSD-zoneinfo",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-zstd-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
@@ -380,7 +373,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.3"
+            "version": "0.1.4"
           },
           {
             "licenses": [
@@ -429,7 +422,7 @@
           {
             "name": "@aws-lite/client",
             "purl": "",
-            "version": "0.24.1"
+            "version": "0.24.3"
           },
           {
             "name": "@aws-lite/s3",
@@ -484,7 +477,7 @@
           {
             "name": "@exodus/bytes",
             "purl": "",
-            "version": "1.15.1"
+            "version": "1.16.0"
           },
           {
             "name": "@hexagon/base64",
@@ -499,177 +492,182 @@
           {
             "name": "@jimp/core",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/diff",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/file-ops",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
+          },
+          {
+            "name": "@jimp/image-q",
+            "purl": "",
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/jpeg-js",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/js-bmp",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/js-gif",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/js-ico",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/js-jpeg",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/js-png",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/js-tiff",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/plugin-blit",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/plugin-blur",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/plugin-border",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/plugin-circle",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/plugin-color",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/plugin-contain",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/plugin-cover",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/plugin-crop",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/plugin-displace",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/plugin-dither",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/plugin-draw",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/plugin-fisheye",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/plugin-flip",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/plugin-hash",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/plugin-lut",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/plugin-mask",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/plugin-morphology",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/plugin-print",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/plugin-quantize",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/plugin-resize",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/plugin-rotate",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/plugin-threshold",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/pngjs",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/types",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@jimp/utils",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "@levischuck/tiny-cbor",
@@ -689,17 +687,17 @@
           {
             "name": "@mikro-orm/cli",
             "purl": "",
-            "version": "7.2.13"
+            "version": "7.2.16"
           },
           {
             "name": "@mikro-orm/core",
             "purl": "",
-            "version": "7.2.13"
+            "version": "7.2.16"
           },
           {
             "name": "@mikro-orm/migrations",
             "purl": "",
-            "version": "7.2.13"
+            "version": "7.2.16"
           },
           {
             "name": "@mikro-orm/nestjs",
@@ -709,37 +707,37 @@
           {
             "name": "@mikro-orm/postgresql",
             "purl": "",
-            "version": "7.2.13"
+            "version": "7.2.16"
           },
           {
             "name": "@mikro-orm/seeder",
             "purl": "",
-            "version": "7.2.13"
+            "version": "7.2.16"
           },
           {
             "name": "@mikro-orm/sql",
             "purl": "",
-            "version": "7.2.13"
+            "version": "7.2.16"
           },
           {
             "name": "@mikro-orm/sqlite",
             "purl": "",
-            "version": "7.2.13"
+            "version": "7.2.16"
           },
           {
             "name": "@modelcontextprotocol/sdk",
             "purl": "",
-            "version": "1.32.2"
+            "version": "1.32.3"
           },
           {
             "name": "@napi-rs/canvas",
             "purl": "",
-            "version": "0.1.80"
+            "version": "0.1.100"
           },
           {
             "name": "@nestjs/common",
             "purl": "",
-            "version": "11.2.12"
+            "version": "11.2.14"
           },
           {
             "name": "@nestjs/config",
@@ -749,7 +747,7 @@
           {
             "name": "@nestjs/core",
             "purl": "",
-            "version": "11.2.12"
+            "version": "11.2.14"
           },
           {
             "name": "@nestjs/mapped-types",
@@ -759,12 +757,12 @@
           {
             "name": "@nestjs/platform-express",
             "purl": "",
-            "version": "11.2.12"
+            "version": "11.2.14"
           },
           {
             "name": "@nestjs/platform-ws",
             "purl": "",
-            "version": "11.2.12"
+            "version": "11.2.14"
           },
           {
             "name": "@nestjs/schedule",
@@ -779,7 +777,7 @@
           {
             "name": "@nestjs/websockets",
             "purl": "",
-            "version": "11.2.12"
+            "version": "11.2.14"
           },
           {
             "name": "@noble/hashes",
@@ -794,27 +792,32 @@
           {
             "name": "@otplib/core",
             "purl": "",
-            "version": "12.0.1"
+            "version": "13.6.0"
           },
           {
-            "name": "@otplib/plugin-crypto",
+            "name": "@otplib/hotp",
             "purl": "",
-            "version": "12.0.1"
+            "version": "13.6.0"
           },
           {
-            "name": "@otplib/plugin-thirty-two",
+            "name": "@otplib/plugin-base32-scure",
             "purl": "",
-            "version": "12.0.1"
+            "version": "13.6.0"
           },
           {
-            "name": "@otplib/preset-default",
+            "name": "@otplib/plugin-crypto-noble",
             "purl": "",
-            "version": "12.0.1"
+            "version": "13.6.0"
           },
           {
-            "name": "@otplib/preset-v11",
+            "name": "@otplib/totp",
             "purl": "",
-            "version": "12.0.1"
+            "version": "13.6.0"
+          },
+          {
+            "name": "@otplib/uri",
+            "purl": "",
+            "version": "13.6.0"
           },
           {
             "name": "@peculiar/asn1-android",
@@ -902,9 +905,14 @@
             "version": "1.4.0"
           },
           {
+            "name": "@scure/base",
+            "purl": "",
+            "version": "2.5.1"
+          },
+          {
             "name": "@simplewebauthn/server",
             "purl": "",
-            "version": "14.1.0"
+            "version": "14.2.1"
           },
           {
             "name": "@tokenizer/inflate",
@@ -919,12 +927,17 @@
           {
             "name": "@trek/server",
             "purl": "",
-            "version": "5.3.0"
+            "version": "5.3.1"
           },
           {
             "name": "@trek/shared",
             "purl": "",
-            "version": "5.3.0"
+            "version": "5.3.1"
+          },
+          {
+            "name": "@types/debug",
+            "purl": "",
+            "version": "4.1.13"
           },
           {
             "name": "@types/estree",
@@ -947,11 +960,6 @@
             "version": "2.1.0"
           },
           {
-            "name": "@types/node",
-            "purl": "",
-            "version": "16.9.1"
-          },
-          {
             "name": "@types/trusted-types",
             "purl": "",
             "version": "2.0.7"
@@ -959,7 +967,7 @@
           {
             "name": "@zone-eu/mailsplit",
             "purl": "",
-            "version": "5.4.16"
+            "version": "5.4.31"
           },
           {
             "name": "accepts",
@@ -1035,11 +1043,6 @@
             "name": "atomic-sleep",
             "purl": "",
             "version": "1.0.0"
-          },
-          {
-            "name": "await-to-js",
-            "purl": "",
-            "version": "3.0.0"
           },
           {
             "name": "aws4",
@@ -1364,12 +1367,12 @@
           {
             "name": "encoding-japanese",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.5.0"
           },
           {
             "name": "entities",
             "purl": "",
-            "version": "8.0.0"
+            "version": "9.0.0"
           },
           {
             "name": "es-define-property",
@@ -1477,11 +1480,6 @@
             "version": "5.12.1"
           },
           {
-            "name": "fflate",
-            "purl": "",
-            "version": "0.8.4"
-          },
-          {
             "name": "file-type",
             "purl": "",
             "version": "21.3.4"
@@ -1584,7 +1582,7 @@
           {
             "name": "hono",
             "purl": "",
-            "version": "4.13.18"
+            "version": "4.13.28"
           },
           {
             "name": "html-encoding-sniffer",
@@ -1607,14 +1605,9 @@
             "version": "1.2.1"
           },
           {
-            "name": "image-q",
-            "purl": "",
-            "version": "4.0.0"
-          },
-          {
             "name": "imapflow",
             "purl": "",
-            "version": "1.7.8"
+            "version": "2.12.2"
           },
           {
             "name": "inflight",
@@ -1635,6 +1628,21 @@
             "name": "ipaddr.js",
             "purl": "",
             "version": "1.9.1"
+          },
+          {
+            "name": "is-alphabetical",
+            "purl": "",
+            "version": "2.0.1"
+          },
+          {
+            "name": "is-alphanumerical",
+            "purl": "",
+            "version": "2.0.1"
+          },
+          {
+            "name": "is-decimal",
+            "purl": "",
+            "version": "2.0.1"
           },
           {
             "name": "is-fullwidth-code-point",
@@ -1679,7 +1687,7 @@
           {
             "name": "jimp",
             "purl": "",
-            "version": "2.3.0"
+            "version": "2.3.1"
           },
           {
             "name": "jose",
@@ -1734,7 +1742,7 @@
           {
             "name": "kysely",
             "purl": "",
-            "version": "0.29.9"
+            "version": "0.29.10"
           },
           {
             "name": "lazystream",
@@ -1744,17 +1752,17 @@
           {
             "name": "libbase64",
             "purl": "",
-            "version": "1.3.0"
+            "version": "1.4.1"
           },
           {
             "name": "libmime",
             "purl": "",
-            "version": "5.4.3"
+            "version": "5.6.5"
           },
           {
             "name": "libqp",
             "purl": "",
-            "version": "2.1.1"
+            "version": "3.0.2"
           },
           {
             "name": "load-esm",
@@ -1839,7 +1847,7 @@
           {
             "name": "mikro-orm",
             "purl": "",
-            "version": "7.2.13"
+            "version": "7.2.16"
           },
           {
             "name": "mime",
@@ -1899,7 +1907,7 @@
           {
             "name": "nodemailer",
             "purl": "",
-            "version": "10.6.3"
+            "version": "10.6.7"
           },
           {
             "name": "normalize-path",
@@ -1944,12 +1952,12 @@
           {
             "name": "opentype.js",
             "purl": "",
-            "version": "2.0.0"
+            "version": "2.0.2"
           },
           {
             "name": "otplib",
             "purl": "",
-            "version": "12.0.1"
+            "version": "13.6.0"
           },
           {
             "name": "p-limit",
@@ -1982,14 +1990,9 @@
             "version": "1.0.6"
           },
           {
-            "name": "parse-bmfont-xml",
-            "purl": "",
-            "version": "1.1.6"
-          },
-          {
             "name": "parse5",
             "purl": "",
-            "version": "8.0.1"
+            "version": "8.1.1"
           },
           {
             "name": "parseurl",
@@ -2085,11 +2088,6 @@
             "name": "pino-std-serializers",
             "purl": "",
             "version": "7.1.0"
-          },
-          {
-            "name": "pixelmatch",
-            "purl": "",
-            "version": "5.3.0"
           },
           {
             "name": "pkce-challenge",
@@ -2237,11 +2235,6 @@
             "version": "2.1.2"
           },
           {
-            "name": "sax",
-            "purl": "",
-            "version": "1.6.0"
-          },
-          {
             "name": "saxes",
             "purl": "",
             "version": "6.0.0"
@@ -2302,11 +2295,6 @@
             "version": "1.0.2"
           },
           {
-            "name": "simple-xml-to-json",
-            "purl": "",
-            "version": "1.2.7"
-          },
-          {
             "name": "smart-buffer",
             "purl": "",
             "version": "4.2.0"
@@ -2314,7 +2302,7 @@
           {
             "name": "socks",
             "purl": "",
-            "version": "2.8.9"
+            "version": "2.8.11"
           },
           {
             "name": "sonic-boom",
@@ -2397,11 +2385,6 @@
             "version": "1.2.7"
           },
           {
-            "name": "thirty-two",
-            "purl": "",
-            "version": "1.0.2"
-          },
-          {
             "name": "thread-stream",
             "purl": "",
             "version": "4.2.1"
@@ -2444,7 +2427,7 @@
           {
             "name": "tough-cookie",
             "purl": "",
-            "version": "6.0.2"
+            "version": "6.1.1"
           },
           {
             "name": "tr46",
@@ -2469,7 +2452,7 @@
           {
             "name": "tsx",
             "purl": "",
-            "version": "4.23.15"
+            "version": "4.23.16"
           },
           {
             "name": "tsyringe",
@@ -2504,7 +2487,7 @@
           {
             "name": "undici",
             "purl": "",
-            "version": "8.12.3"
+            "version": "8.14.1"
           },
           {
             "name": "universalify",
@@ -2584,7 +2567,7 @@
           {
             "name": "ws",
             "purl": "",
-            "version": "8.23.2"
+            "version": "8.23.4"
           },
           {
             "name": "xml-name-validator",
@@ -2595,21 +2578,6 @@
             "name": "xml-naming",
             "purl": "",
             "version": "0.3.0"
-          },
-          {
-            "name": "xml-parse-from-string",
-            "purl": "",
-            "version": "1.0.1"
-          },
-          {
-            "name": "xml2js",
-            "purl": "",
-            "version": "0.5.0"
-          },
-          {
-            "name": "xmlbuilder",
-            "purl": "",
-            "version": "11.0.1"
           },
           {
             "name": "xmlchars",
@@ -2660,15 +2628,15 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 57,
+        "freebsd": 56,
         "go": 0,
         "java": 0,
-        "node": 447,
+        "node": 442,
         "php": 0,
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 504
+        "total": 498
       }
     }
   }
