@@ -3,7 +3,7 @@ name: trek
 x-daemonless:
   title: "Trek"
   icon: ":material-map-marker-path:"
-  category: "Productivity"
+  category: "Productivity & Docs"
   description: "Self-hosted travel/trip planner with real-time collaboration, interactive maps, PWA support, SSO, budgets, and packing lists."
   upstream_url: "https://github.com/mauriceboe/TREK"
   web_url: "https://liketrek.com/"
